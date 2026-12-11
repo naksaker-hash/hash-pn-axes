@@ -22,7 +22,7 @@ A ResNet18 axis network is trained on visual position angles to measure the symm
 | `refs/pa_tables/` | Visual position angles from Weidmann & Diaz (2008), Rees & Zijlstra (2013), Corradi et al. (1998) and Tan et al. (2023), with a README on frames and axis definitions |
 | `scripts/` | Pipeline (see `run_all.sh` for the order) |
 
-Trained weights are attached to the GitHub release: `pa_cnn_full.pt` (axis network trained on all 350 labels), `morph_full.pt` (classification network trained on all 2332 R, E, B and S PNe with the settings of `scripts/09_morph_classifier.py`, written by `scripts/61_morph_full_save.py`) and `yolo26n-seg_s{0,1,2}.pt` (segmentation networks, three seeds).
+Trained weights are attached to the GitHub releases (v1.0 holds the axis and segmentation networks, v1.1 the classification network): `pa_cnn_full.pt` (axis network trained on all 350 labels), `morph_full.pt` (classification network trained on all 2332 R, E, B and S PNe with the settings of `scripts/09_morph_classifier.py`, written by `scripts/61_morph_full_save.py`) and `yolo26n-seg_s{0,1,2}.pt` (segmentation networks, three seeds).
 
 ## Revision 1 (MN-26-3658-P.R1)
 
