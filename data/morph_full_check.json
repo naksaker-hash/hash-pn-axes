@@ -1,0 +1,7 @@
+{
+ "n_train": 2332,
+ "train_agree_HASH": 0.8902229845626072,
+ "agree_with_out_of_fold": 0.6397941680960549,
+ "IA_agree_with_earlier_full_run": 1.0,
+ "n_IA": 19
+}

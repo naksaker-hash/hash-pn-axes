@@ -1,0 +1,110 @@
+{
+ "MASH": {
+  "n": 168,
+  "median_mean_of_seeds": 11.190363025665283,
+  "median_seed_sd": 0.7794842175419504,
+  "gross_pct_mean_of_seeds": 6.071428571428572,
+  "n_gross_seed_avg": 10.0,
+  "size_median": 28.0,
+  "size_q25": 17.0,
+  "size_q75": 46.625,
+  "n_below_10": 1,
+  "surveys": {
+   "VPHAS": 155,
+   "SHS": 12,
+   "IPHAS": 1
+  },
+  "n_round": 7
+ },
+ "DSS2": {
+  "n": 121,
+  "median_mean_of_seeds": 12.124217987060547,
+  "median_seed_sd": 1.0873004357747078,
+  "gross_pct_mean_of_seeds": 8.264462809917354,
+  "n_gross_seed_avg": 9.0,
+  "size_median": 31.9,
+  "size_q25": 20.0,
+  "size_q75": 59.0,
+  "n_below_10": 6,
+  "surveys": {
+   "VPHAS": 65,
+   "SHS": 28,
+   "IPHAS": 28
+  },
+  "n_round": 6
+ },
+ "HST": {
+  "n": 19,
+  "median_mean_of_seeds": 15.769358062744141,
+  "median_seed_sd": 2.6760608929975485,
+  "gross_pct_mean_of_seeds": 5.263157894736842,
+  "n_gross_seed_avg": 1.0,
+  "size_median": 6.0,
+  "size_q25": 5.25,
+  "size_q75": 8.05,
+  "n_below_10": 15,
+  "surveys": {
+   "VPHAS": 19
+  },
+  "n_round": 1
+ },
+ "CAM98": {
+  "n": 30,
+  "median_mean_of_seeds": 5.589848518371582,
+  "median_seed_sd": 0.40516014103673503,
+  "gross_pct_mean_of_seeds": 0.0,
+  "n_gross_seed_avg": 0.0,
+  "size_median": 9.85,
+  "size_q25": 6.4750000000000005,
+  "size_q75": 16.6,
+  "n_below_10": 15,
+  "surveys": {
+   "VPHAS": 17,
+   "IPHAS": 11,
+   "SHS": 2
+  },
+  "n_round": 0
+ },
+ "other": {
+  "n": 12,
+  "median_mean_of_seeds": 32.578093719482425,
+  "median_seed_sd": 3.6637866475859595,
+  "gross_pct_mean_of_seeds": 20.0,
+  "n_gross_seed_avg": 2.0,
+  "size_median": 7.15,
+  "size_q25": 5.0,
+  "size_q75": 17.25,
+  "n_below_10": 8,
+  "surveys": {
+   "VPHAS": 8,
+   "SHS": 3,
+   "IPHAS": 1
+  },
+  "n_round": 2
+ },
+ "all": {
+  "n": 350,
+  "median_mean_of_seeds": 11.492712497711182,
+  "median_seed_sd": 0.6569510026373894,
+  "gross_pct_mean_of_seeds": 6.742857142857142,
+  "n_gross_seed_avg": 22.0,
+  "size_median": 24.1,
+  "size_q25": 16.0,
+  "size_q75": 46.0,
+  "n_below_10": 45,
+  "surveys": {
+   "VPHAS": 264,
+   "SHS": 45,
+   "IPHAS": 41
+  },
+  "n_round": 16
+ },
+ "catalogue": {
+  "n": 1097,
+  "size_median": 15.5,
+  "n_below_4": 41,
+  "n_below_10": 301,
+  "frac_below_10": 0.27438468550592526
+ },
+ "labels_frac_below_10": 0.12857142857142856
+}
